@@ -1,38 +1,149 @@
 [
   {
+    "id": "1",
     "name": "Aliva Priva Jardin",
-    "price": "47,043",
-    "detail": "Jakarta Garden City Street, Cakung. Pulo Gadung, Jakarta Timur, DKI Jakarta",
-    "image": "./r1.png"
+    "price": "50,500",
+    "detail": "Meadow Lane, Greenfield Estate, Springfield, IL",
+    "image": "/residency1.png",
+    "features": "1 Kanal Double Unit House Available For Sale In DHA 2 Islamabad-Solid Constructed Well Maintained House-High Quality Wood Doors-Modern Kitchen With High Quality Fittings And Appliances-Spacious Bedroom,Bathrooms And Living Area-Easy Access From Main Jinnah And Iqbal Blvd-Close Proximity To Schools,Shopping Centres, And Other Amenities-Secure And Gated Community With 24/7 Surveillance ",
+    "location": "Meadow Lane, Greenfield Estate, Springfield, IL",
+    "amenities": ["24/7 Security", "Wifi", "Elevator", "Laundry"],
+    "floorPlans": [
+      {
+        "image": "/residency1.png",
+        "description": "2-Bedroom Apartment"
+      },
+      {
+        "image": "/residency1.png",
+        "description": "3-Bedroom Apartment"
+      },
+      {
+        "image": "/residency1.png",
+        "description": "3-Bedroom Apartment"
+      }
+    ]
   },
   {
-    "name": "Asatti Garden City",
-    "price": "66,353",
-    "detail": "Pahlawan Street XVII No.215, Cinangka, Sawangan, Depok, Jawa Barat",
-    "image": "./r2.png"
+    "id": "2",
+    "name": "Lakewood Residences",
+    "price": "72,150",
+    "detail": "Sunset Boulevard, Lakeside Drive, Clearwater, FL",
+    "image": "/residency2.png",
+   "features": "1 Kanal Double Unit House Available For Sale In DHA 2 Islamabad-Solid Constructed Well Maintained House-High Quality Wood Doors-Modern Kitchen With High Quality Fittings And Appliances-Spacious Bedroom,Bathrooms And Living Area-Easy Access From Main Jinnah And Iqbal Blvd-Close Proximity To Schools,Shopping Centres, And Other Amenities-Secure And Gated Community With 24/7 Surveillance ",
+    "location": "Sunset Boulevard, Lakeside Drive, Clearwater, FL",
+    "amenities": ["Community Center", "Parking", "24/7 Concierge", "Outdoor BBQ"],
+    "floorPlans": [
+      {
+        "image": "/residency2.png",
+        "description": "Studio Apartment"
+      },
+      {
+        "image": "/residency2.png",
+        "description": "Penthouse"
+      },
+      {
+        "image": "/residency2.png",
+        "description": "Penthouse"
+      }
+      
+    ]
   },
   {
-    "name": "Citralan Puri Serang",
-    "price": "35,853",
-    "detail": "Ruko Puri Indah Residence Block A7, Lingkar Street, Ciracas, Serang, Banten",
-    "image": "./r3.png"
+    "id": "3",
+    "name": "Willow Creek Apartments",
+    "price": "40,275",
+    "detail": "Hillside Avenue, Willow Creek, Portland, OR",
+    "image": "/residency3.png",
+   "features": "1 Kanal Double Unit House Available For Sale In DHA 2 Islamabad-Solid Constructed Well Maintained House-High Quality Wood Doors-Modern Kitchen With High Quality Fittings And Appliances-Spacious Bedroom,Bathrooms And Living Area-Easy Access From Main Jinnah And Iqbal Blvd-Close Proximity To Schools,Shopping Centres, And Other Amenities-Secure And Gated Community With 24/7 Surveillance ",
+    "location": "Hillside Avenue, Willow Creek, Portland, OR",
+    "amenities": ["24/7 Security", "Pet-Friendly", "Gym", "Parking"],
+    "floorPlans": [
+      {
+        "image": "/residency3.png",
+        "description": "1-Bedroom Apartment"
+      },
+      {
+        "image": "/residency3.png",
+        "description": "2-Bedroom Apartment"
+      }
+      ,
+      {
+        "image": "/residency3.png",
+        "description": "2-Bedroom Apartment"
+      }
+    ]
   },
   {
-    "name": "Aliva Priva Jardin",
-    "price": "47,043",
-    "detail": "Jakarta Garden City Street, Cakung. Pulo Gadung, Jakarta Timur, DKI Jakarta",
-    "image": "./r1.png"
+    "id": "4",
+    "name": "Cedar Grove Villas",
+    "price": "58,320",
+    "detail": "Cedar Avenue, Downtown District, Austin, TX",
+    "image": "/residency1.png",
+   "features": "1 Kanal Double Unit House Available For Sale In DHA 2 Islamabad-Solid Constructed Well Maintained House-High Quality Wood Doors-Modern Kitchen With High Quality Fittings And Appliances-Spacious Bedroom,Bathrooms And Living Area-Easy Access From Main Jinnah And Iqbal Blvd-Close Proximity To Schools,Shopping Centres, And Other Amenities-Secure And Gated Community With 24/7 Surveillance ",
+    "location": "Cedar Avenue, Downtown District, Austin, TX",
+    "amenities": ["Pool", "Jacuzzi", "Fitness Center", "Community Garden"],
+    "floorPlans": [
+      {
+        "image": "/residency3.png",
+        "description": "3-Bedroom Villa"
+      },
+      {
+        "image": "/residency3.png",
+        "description": "4-Bedroom Villa"
+      },
+      {
+        "image": "/residency3.png",
+        "description": "4-Bedroom Villa"
+      }
+    ]
   },
   {
-    "name": "Asatti Garden City",
-    "price": "66,353",
-    "detail": "Pahlawan Street XVII No.215, Cinangka, Sawangan, Depok, Jawa Barat",
-    "image": "./r2.png"
+    "id": "5",
+    "name": "Oakwood Estates",
+    "price": "68,450",
+    "detail": "Oakwood Drive, Elmwood City, Chicago, IL",
+    "image": "/residency2.png",
+    "features": "1 Kanal Double Unit House Available For Sale In DHA 2 Islamabad-Solid Constructed Well Maintained House-High Quality Wood Doors-Modern Kitchen With High Quality Fittings And Appliances-Spacious Bedroom,Bathrooms And Living Area-Easy Access From Main Jinnah And Iqbal Blvd-Close Proximity To Schools,Shopping Centres, And Other Amenities-Secure And Gated Community With 24/7 Surveillance ",
+    "location": "Oakwood Drive, Elmwood City, Chicago, IL",
+    "amenities": ["Clubhouse", "Outdoor Activities", "Tennis Court", "Barbecue Area"],
+    "floorPlans": [
+      {
+        "image": "/residency1.png",
+        "description": "2-Bedroom Townhouse"
+      },
+      {
+        "image": "/residency1.png",
+        "description": "3-Bedroom Townhouse"
+      },
+      {
+        "image": "/residency1.png",
+        "description": "3-Bedroom Townhouse"
+      }
+    ]
   },
   {
-    "name": "Citralan Puri Serang",
-    "price": "35,853",
-    "detail": "Ruko Puri Indah Residence Block A7, Lingkar Street, Ciracas, Serang, Banten",
-    "image": "./r3.png"
+    "id": "6",
+    "name": "Sunnydale Homes",
+    "price": "42,900",
+    "detail": "Sunshine Street, Sunnydale, San Diego, CA",
+    "image": "/residency3.png",
+   "features": "1 Kanal Double Unit House Available For Sale In DHA 2 Islamabad-Solid Constructed Well Maintained House-High Quality Wood Doors-Modern Kitchen With High Quality Fittings And Appliances-Spacious Bedroom,Bathrooms And Living Area-Easy Access From Main Jinnah And Iqbal Blvd-Close Proximity To Schools,Shopping Centres, And Other Amenities-Secure And Gated Community With 24/7 Surveillance ",
+    "location": "Sunshine Street, Sunnydale, San Diego, CA",
+    "amenities": ["Pet-Friendly", "Laundry Facility", "Parking", "Clubhouse"],
+    "floorPlans": [
+      {
+        "image": "/residency2.png",
+        "description": "Studio Home"
+      },
+      {
+        "image": "/residency2.png",
+        "description": "2-Bedroom Home"
+      }
+      ,
+      {
+        "image": "/residency2.png",
+        "description": "2-Bedroom Home"
+      }
+    ]
   }
 ]

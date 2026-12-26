@@ -1,0 +1,26 @@
+.footer-container{
+    justify-content: space-between;
+}
+.footer-left{
+    align-items: flex-start; 
+    text-align: left;
+    gap: 0.5rem;
+    color: red;
+}
+.footer-menu{
+    gap: 1.5rem;
+    margin-top: 1.5rem;
+    font-weight: 500;
+}
+@media (max-width: 768px) {
+    .footer-container{
+        justify-content: center;
+    }
+    .footer-container>div{
+        align-items: center !important;
+        text-align: center;
+    }
+    .footer-right{
+        justify-content: center;
+    }
+}

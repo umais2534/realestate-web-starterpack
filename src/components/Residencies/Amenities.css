@@ -1,0 +1,140 @@
+.amenities-container {
+   
+    padding: 20px;
+    background-color: #fff;
+    border: 1px solid #ddd;
+    border-radius: 20px;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.1);
+}
+
+.amenities-container h3 {
+    font-size: 1.2rem;
+    font-family: "Poppins", sans-serif;
+    margin-bottom: 10px;
+}
+
+.amenities-content {
+    display: flex;
+    justify-content: space-between;
+    flex-wrap: wrap;
+}
+
+.amenities-category {
+    width: 70%;
+}
+
+.amenities-category h4 {
+    font-size: 1.2rem;
+    margin-bottom: 10px;
+}
+
+.amenities-list {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 10px;
+    list-style: none;
+    padding: 0;
+    color: blue;
+}
+
+.amenities-list li {
+    display: flex;
+    align-items: center;
+    font-size: 0.9rem;
+    color: #333;
+}
+
+.amenities-list li svg {
+    margin-right: 8px;
+    color: #e67e22;
+}
+
+.amenities-summary {
+    width: 25%;
+}
+
+.summary-list {
+    list-style: none;
+    padding: 0;
+    margin-top: 35px;
+}
+
+.summary-list li {
+    display: flex;
+    align-items: center;
+    font-size: 0.9rem;
+    margin-bottom: 8px;
+    color: #333;
+}
+
+.summary-list li svg {
+    margin-right: 8px;
+    color:#e67e22;
+}
+
+.view-more {
+    margin-top: 10px;
+    text-align: right;
+}
+
+.view-more a {
+    color: green;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+.view-more a:hover {
+    text-decoration: underline;
+}
+
+
+@media (max-width: 830px) {
+    .amenities-content {
+        flex-direction: column; 
+        align-items: stretch; 
+    }
+    
+    .amenities-category, .amenities-summary {
+        width: 100%; 
+    }
+
+    .amenities-list {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .summary-list {
+        display: grid; 
+        grid-template-columns: 1fr 1fr; 
+        gap: 10px;
+    }
+
+    .summary-list li {
+        font-size: 0.85rem; 
+    }
+}
+
+@media (max-width: 600px) {
+    .amenities-list {
+        grid-template-columns: 1fr; 
+    }
+
+    .summary-list {
+        grid-template-columns: 1fr; 
+    }
+
+    .amenities-category {
+        width: 100%; 
+    }
+
+    .amenities-summary {
+        width: 100%; 
+    }
+
+    .summary-list li {
+        font-size: 0.8rem; 
+    }
+
+    .view-more {
+        text-align: center; 
+    }
+}

@@ -1,0 +1,124 @@
+.c-container {
+  justify-content: space-between;
+}
+.c-container > div {
+  flex: 1;
+}
+.c-right {
+  width: 100%;
+}
+.c-left {
+  gap: 0.5rem;
+}
+.contactModes {
+  margin-top: 2rem;
+  gap: 1rem;
+}
+.contactModes .row {
+  gap: 1.5rem;
+}
+.mode {
+  width: 16rem;
+  border: 0.8px solid rgba(128, 128, 128, 0.143);
+  border-radius: 5px;
+  gap: 1rem;
+  padding: 1rem;
+ 
+  transition: all 300ms ease-in;
+}
+.mode .button {
+  background: #eeeeff;
+  color: #4066ff;
+  font-size: 0.9rem;
+  width: 100%;
+
+  font-weight: 600;
+}
+.mode > :nth-child(1) {
+  width: 100%;
+  gap: 1.6rem;
+}
+.mode .detail .primaryText {
+  font-size: 1.1rem;
+  font-weight: 600;
+}
+
+.mode:hover {
+  scale: 1.1;
+  box-shadow:0px 23px 21px -8px rgba(136, 160, 255, 0.25);
+}
+
+.mode .button:hover {
+  background: linear-gradient(97.05deg, #4066ff 3.76%, #2949c6 100%);
+  color: white;
+  scale: 0.8;
+}
+.popup {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: rgba(0, 0, 0, 0.6);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.popup-content {
+  background: #fff;
+  padding: 2rem;
+  border-radius: 10px;
+  width: 90%;
+  max-width: 400px;
+  text-align: center;
+}
+
+.popup-content textarea {
+  width: 100%;
+  height: 100px;
+  margin-bottom: 1rem;
+  padding: 0.5rem;
+  border: 1px solid #ccc;
+  border-radius: 5px;
+}
+
+.popup-actions {
+  display: flex;
+  justify-content: space-between;
+  gap: 1rem;
+}
+
+.popup-actions button {
+  flex: 1;
+  padding: 0.5rem;
+  background: #4066ff;
+  color: #fff;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+}
+
+.popup-actions button:hover {
+  background: #2949c6;
+}
+
+@media (max-width: 1024px) {
+  .c-container {
+    flex-direction: column;
+  }
+  .c-right {
+    justify-content: center;
+  }
+
+
+    .contactModes{
+        width: 100%;
+    }
+    .row{
+        flex-direction: column;
+        width: 100%;
+    }
+    .mode{
+        width: 100%;
+      }   }
